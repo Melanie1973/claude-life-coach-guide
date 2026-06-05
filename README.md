@@ -21,7 +21,7 @@ The whole thing comes down to three things you *teach* it — **memory, identity
 - Copy-paste starter prompts throughout
 
 ## License
-Free to read, share, and use. Built to be given away.
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to share and adapt, even commercially, with attribution to Melanie Lynn Kertley. See [LICENSE](LICENSE). Built to be given away.
 
 ---
 
